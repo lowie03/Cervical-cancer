@@ -1,5 +1,6 @@
 # Python bytecode
 __pycache__/
+*.py[cod]
 *.pyc
 *.pyo
 *.pyd
@@ -7,15 +8,33 @@ __pycache__/
 # Virtual Environments
 venv/
 env/
+venv/
 .venv/
 
 # Environment variables (Secrets)
 .env
+.pytest_cache/
 
 # IDE settings
 .vscode/
 .idea/
+*.egg-info/
+dist/
+build/
+__pypackages__/
+*.log
 
 # OS generated files
 .DS_Store
+
+# Byte-compiled / optimized / DLL files
+*.so
+*.dylib
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Local virtual environments
+ENV/
+env.bak/
 Thumbs.db
