@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+*.pyc
+env/
+venv/
+.venv/
+.env
+.pytest_cache/
+.vscode/
+.idea/
+*.egg-info/
+dist/
+build/
+__pypackages__/
+*.log
+.DS_Store
+
+# Byte-compiled / optimized / DLL files
+*.so
+*.dylib
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Local virtual environments
+ENV/
+env.bak/
